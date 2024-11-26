@@ -1,7 +1,6 @@
 # tests/tests.py
 import unittest
 import sys
-
 # Pour pouvoir l'exécuter depuis le répertoire tests/
 sys.path.insert(0, "..")
 

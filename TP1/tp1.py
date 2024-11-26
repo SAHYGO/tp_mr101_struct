@@ -30,3 +30,23 @@ liste = [1, 2, 3, 4, 2, 2, 5]
 element = 2
 resultat = compter(liste, element)
 print(f"L'élément {element} apparaît {resultat} fois dans la liste.")
+
+
+def contient (lst, elmt):
+    for element in lst:
+        if element == elmt:
+            return True
+    return False
+
+def firstIndexOf (lst, elmt):
+    for index,element in enumerate(lst):
+        if element == elmt:
+            return index
+    return -1
+
+def lastIndexOf(lst, elmt):
+
+    for index in range(len(lst) - 1, -1, -1):  # Parcours de la liste en sens inverse
+        if lst[index] == elmt:
+            return index
+    return -1
