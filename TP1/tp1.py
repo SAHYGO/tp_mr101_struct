@@ -12,3 +12,21 @@ def getRandomList(taille, mn, mx):
 
     return [random.randint(mn, mx) for _ in range(taille)]
 
+
+def compter(lst, elmt):
+
+    compteur = 0
+
+    for element in lst:
+
+        if element == elmt:
+            compteur += 1
+
+    return compteur
+
+
+
+liste = [1, 2, 3, 4, 2, 2, 5]
+element = 2
+resultat = compter(liste, element)
+print(f"L'élément {element} apparaît {resultat} fois dans la liste.")
