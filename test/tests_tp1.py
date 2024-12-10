@@ -4,7 +4,6 @@ import unittest
 from TP1.tp1 import *
 from random import randint
 
-
 class TestTP1(unittest.TestCase):
 
     @unittest.skipIf('compter' not in globals() or 'getRandomList' not in globals(),

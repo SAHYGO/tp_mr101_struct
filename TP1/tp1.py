@@ -50,4 +50,3 @@ def lastIndexOf(lst, elmt):
         if lst[index] == elmt:
             return index
     return -1
-
